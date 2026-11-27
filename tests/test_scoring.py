@@ -39,6 +39,15 @@ class TestExtractPrize(unittest.TestCase):
                 "The challenge prize pool is $7,250.")
         self.assertEqual(extract_prize(text), 7250.0)
 
+    def test_paid_to_date_is_aggregate(self):
+        text = ("Meta has paid roughly $1.2 million in bug bounties so far. "
+                "A $300,000 award went to a pre-launch flaw.")
+        self.assertEqual(extract_prize(text), 300_000.0)
+
+    def test_credits_are_not_a_cash_prize(self):
+        text = "A program-wide pool of more than $9M in credits from partners."
+        self.assertEqual(extract_prize(text), 0.0)
+
 
 class TestExtractDeadline(unittest.TestCase):
     def test_iso_date(self):
@@ -67,6 +76,14 @@ class TestScoreText(unittest.TestCase):
         s = score_text("free to enter no entry fee anyone can open to all beginner", verified=True)
         self.assertLessEqual(s.probability, 0.85)
         self.assertGreaterEqual(s.probability, 0.03)
+
+    def test_past_deadline_dropped(self):
+        s = score_text("Prize pool $5,000. Deadline: January 5, 2026.", verified=True)
+        self.assertEqual(s.deadline, "")
+
+    def test_future_deadline_kept(self):
+        s = score_text("Prize pool $5,000. Deadline: December 8, 2027.", verified=True)
+        self.assertEqual(s.deadline, "2027-12-08")
 
 
 if __name__ == "__main__":

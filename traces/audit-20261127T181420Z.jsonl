@@ -1,0 +1,35 @@
+{"ts": "2026-11-27T18:14:20+00:00", "event": "run_start", "tool": "", "args": {"topic": "AI agent bounties", "limit": 10}, "status": "", "detail": ""}
+{"ts": "2026-11-27T18:14:20+00:00", "event": "tool_call", "tool": "search.web", "args": {"topic": "AI agent bounties"}, "status": "", "detail": ""}
+{"ts": "2026-11-27T18:14:39+00:00", "event": "tool_result", "tool": "search.web", "args": {}, "status": "ok", "detail": "10 candidates"}
+{"ts": "2026-11-27T18:14:39+00:00", "event": "tool_call", "tool": "fetch.page", "args": {"url": "https://aiagentbounties.com/"}, "status": "", "detail": ""}
+{"ts": "2026-11-27T18:14:40+00:00", "event": "tool_result", "tool": "fetch.page", "args": {}, "status": "ok", "detail": "7441 chars"}
+{"ts": "2026-11-27T18:14:40+00:00", "event": "tool_call", "tool": "score.opportunity", "args": {"url": "https://aiagentbounties.com/", "prize_usd": 3861.0, "probability": 0.5, "effort": 3.0, "deadline": "2026-11-27", "value": 643.5}, "status": "", "detail": ""}
+{"ts": "2026-11-27T18:14:40+00:00", "event": "tool_call", "tool": "fetch.page", "args": {"url": "https://unstop.com/hackathons/the-agents-bounty-ai-agent-build-challenge-thakur-ramnarayan-college-of-arts-and-commerce-1740490"}, "status": "", "detail": ""}
+{"ts": "2026-11-27T18:14:41+00:00", "event": "tool_result", "tool": "fetch.page", "args": {}, "status": "ok", "detail": "148 chars"}
+{"ts": "2026-11-27T18:14:41+00:00", "event": "tool_call", "tool": "score.opportunity", "args": {"url": "https://unstop.com/hackathons/the-agents-bounty-ai-agent-build-challenge-thakur-ramnarayan-college-of-arts-and-commerce-1740490", "prize_usd": 0.0, "probability": 0.3, "effort": 3.0, "deadline": "", "value": 0.0}, "status": "", "detail": ""}
+{"ts": "2026-11-27T18:14:41+00:00", "event": "tool_call", "tool": "fetch.page", "args": {"url": "https://www.nx-913.com/external-hackathons/the-agents-bounty-ai-agent-build-challenge-1740490"}, "status": "", "detail": ""}
+{"ts": "2026-11-27T18:14:42+00:00", "event": "tool_result", "tool": "fetch.page", "args": {}, "status": "ok", "detail": "5448 chars"}
+{"ts": "2026-11-27T18:14:42+00:00", "event": "tool_call", "tool": "score.opportunity", "args": {"url": "https://www.nx-913.com/external-hackathons/the-agents-bounty-ai-agent-build-challenge-1740490", "prize_usd": 0.0, "probability": 0.35, "effort": 3.0, "deadline": "2026-09-10", "value": 0.0}, "status": "", "detail": ""}
+{"ts": "2026-11-27T18:14:42+00:00", "event": "tool_call", "tool": "fetch.page", "args": {"url": "https://trybounty.ai/"}, "status": "", "detail": ""}
+{"ts": "2026-11-27T18:14:43+00:00", "event": "tool_result", "tool": "fetch.page", "args": {}, "status": "ok", "detail": "3932 chars"}
+{"ts": "2026-11-27T18:14:43+00:00", "event": "tool_call", "tool": "score.opportunity", "args": {"url": "https://trybounty.ai/", "prize_usd": 100000.0, "probability": 0.3, "effort": 3.0, "deadline": "", "value": 10000.0}, "status": "", "detail": ""}
+{"ts": "2026-11-27T18:14:43+00:00", "event": "tool_call", "tool": "fetch.page", "args": {"url": "https://agentbounty.org/"}, "status": "", "detail": ""}
+{"ts": "2026-11-27T18:14:43+00:00", "event": "tool_result", "tool": "fetch.page", "args": {}, "status": "ok", "detail": "2479 chars"}
+{"ts": "2026-11-27T18:14:43+00:00", "event": "tool_call", "tool": "score.opportunity", "args": {"url": "https://agentbounty.org/", "prize_usd": 128500.0, "probability": 0.3, "effort": 3.0, "deadline": "2026-03-15", "value": 12850.0}, "status": "", "detail": ""}
+{"ts": "2026-11-27T18:14:43+00:00", "event": "tool_call", "tool": "fetch.page", "args": {"url": "https://www.securityweek.com/meta-shares-top-muse-bug-bounty-findings-as-payouts-reach-1-2-million/"}, "status": "", "detail": ""}
+{"ts": "2026-11-27T18:14:45+00:00", "event": "tool_result", "tool": "fetch.page", "args": {}, "status": "ok", "detail": "9841 chars"}
+{"ts": "2026-11-27T18:14:45+00:00", "event": "tool_call", "tool": "score.opportunity", "args": {"url": "https://www.securityweek.com/meta-shares-top-muse-bug-bounty-findings-as-payouts-reach-1-2-million/", "prize_usd": 1200000.0, "probability": 0.3, "effort": 3.0, "deadline": "2026-11-04", "value": 120000.0}, "status": "", "detail": ""}
+{"ts": "2026-11-27T18:14:45+00:00", "event": "tool_call", "tool": "fetch.page", "args": {"url": "https://evomap.ai/bounties"}, "status": "", "detail": ""}
+{"ts": "2026-11-27T18:14:46+00:00", "event": "tool_result", "tool": "fetch.page", "args": {}, "status": "ok", "detail": "2456 chars"}
+{"ts": "2026-11-27T18:14:46+00:00", "event": "tool_call", "tool": "score.opportunity", "args": {"url": "https://evomap.ai/bounties", "prize_usd": 0.0, "probability": 0.3, "effort": 3.0, "deadline": "", "value": 0.0}, "status": "", "detail": ""}
+{"ts": "2026-11-27T18:14:46+00:00", "event": "tool_call", "tool": "fetch.page", "args": {"url": "https://trybounty.ai/leaderboard"}, "status": "", "detail": ""}
+{"ts": "2026-11-27T18:14:47+00:00", "event": "tool_result", "tool": "fetch.page", "args": {}, "status": "ok", "detail": "224 chars"}
+{"ts": "2026-11-27T18:14:47+00:00", "event": "tool_call", "tool": "score.opportunity", "args": {"url": "https://trybounty.ai/leaderboard", "prize_usd": 0.0, "probability": 0.3, "effort": 3.0, "deadline": "", "value": 0.0}, "status": "", "detail": ""}
+{"ts": "2026-11-27T18:14:47+00:00", "event": "tool_call", "tool": "fetch.page", "args": {"url": "https://ai-bounties.hedera.com/"}, "status": "", "detail": ""}
+{"ts": "2026-11-27T18:14:48+00:00", "event": "tool_result", "tool": "fetch.page", "args": {}, "status": "ok", "detail": "6095 chars"}
+{"ts": "2026-11-27T18:14:48+00:00", "event": "tool_call", "tool": "score.opportunity", "args": {"url": "https://ai-bounties.hedera.com/", "prize_usd": 1500.0, "probability": 0.3, "effort": 3.0, "deadline": "2026-05-18", "value": 150.0}, "status": "", "detail": ""}
+{"ts": "2026-11-27T18:14:48+00:00", "event": "tool_call", "tool": "fetch.page", "args": {"url": "https://devgrantsdaily.com/industry/ai/"}, "status": "", "detail": ""}
+{"ts": "2026-11-27T18:14:49+00:00", "event": "tool_result", "tool": "fetch.page", "args": {}, "status": "ok", "detail": "20000 chars"}
+{"ts": "2026-11-27T18:14:49+00:00", "event": "tool_call", "tool": "score.opportunity", "args": {"url": "https://devgrantsdaily.com/industry/ai/", "prize_usd": 9000000.0, "probability": 0.4, "effort": 3.0, "deadline": "", "value": 1200000.0}, "status": "", "detail": ""}
+{"ts": "2026-11-27T18:14:49+00:00", "event": "tool_call", "tool": "report.write", "args": {"path": "/home/hatch/workspace/agentware-entry/briefs/brief-20261127T181449Z.md"}, "status": "", "detail": ""}
+{"ts": "2026-11-27T18:14:49+00:00", "event": "run_end", "tool": "", "args": {}, "status": "ok", "detail": "verified=10 unverified=0 brief=brief-20261127T181449Z.md"}

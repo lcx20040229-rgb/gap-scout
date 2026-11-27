@@ -46,6 +46,8 @@ PRIZE_CONTEXT = ("prize", "pool", "bounty", "bounties", "reward", "rewards",
                  "奖金", "奖励", "奖池")
 AGGREGATE_CONTEXT = ("paid out", "paid to", "have won", "winners have",
                      "distributed", "total paid", "paid so far", "earned by",
+                     "has paid", "have paid", "had paid", "payouts reach",
+                     "payouts reached", "in credits",
                      "累计", "已发放")
 
 
@@ -147,6 +149,10 @@ def score_text(text: str, verified: bool) -> Score:
     s = Score()
     s.prize_usd = extract_prize(text)
     s.deadline = extract_deadline(text)
+    if s.deadline and s.deadline < date.today().isoformat():
+        # A byline or an old event date is not a deadline to act on.
+        s.signals.append(f"dropped past date {s.deadline} (not a live deadline)")
+        s.deadline = ""
 
     # Probability: base rate adjusted by access signals and verification.
     p = 0.30 if verified else 0.12
