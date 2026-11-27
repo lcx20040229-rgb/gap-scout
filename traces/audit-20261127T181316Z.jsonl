@@ -1,0 +1,3 @@
+{"ts": "2026-11-27T18:13:16+00:00", "event": "run_start", "tool": "", "args": {"topic": "kill switch test", "limit": 10}, "status": "", "detail": ""}
+{"ts": "2026-11-27T18:13:16+00:00", "event": "kill_switch", "tool": "", "args": {}, "status": "triggered", "detail": "AGENTWARE_KILL set or STOP file present"}
+{"ts": "2026-11-27T18:13:16+00:00", "event": "run_end", "tool": "", "args": {}, "status": "killed", "detail": ""}

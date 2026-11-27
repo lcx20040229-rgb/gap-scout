@@ -1,0 +1,35 @@
+{"ts": "2026-11-27T05:49:41+00:00", "event": "run_start", "tool": "", "args": {"topic": "test", "limit": 10}, "status": "", "detail": ""}
+{"ts": "2026-11-27T05:49:41+00:00", "event": "tool_call", "tool": "search.web", "args": {"topic": "test"}, "status": "", "detail": ""}
+{"ts": "2026-11-27T05:49:42+00:00", "event": "tool_result", "tool": "search.web", "args": {}, "status": "ok", "detail": "10 candidates"}
+{"ts": "2026-11-27T05:49:42+00:00", "event": "tool_call", "tool": "fetch.page", "args": {"url": "https://www.speedtest.net/"}, "status": "", "detail": ""}
+{"ts": "2026-11-27T05:49:43+00:00", "event": "tool_result", "tool": "fetch.page", "args": {}, "status": "ok", "detail": "1376 chars"}
+{"ts": "2026-11-27T05:49:43+00:00", "event": "tool_call", "tool": "score.opportunity", "args": {"url": "https://www.speedtest.net/", "prize_usd": 0.0, "probability": 0.3, "effort": 3.0, "deadline": "", "value": 0.0}, "status": "", "detail": ""}
+{"ts": "2026-11-27T05:49:43+00:00", "event": "tool_call", "tool": "fetch.page", "args": {"url": "https://www.speedtest.net/run"}, "status": "", "detail": ""}
+{"ts": "2026-11-27T05:49:44+00:00", "event": "tool_result", "tool": "fetch.page", "args": {}, "status": "ok", "detail": "52 chars"}
+{"ts": "2026-11-27T05:49:44+00:00", "event": "tool_call", "tool": "score.opportunity", "args": {"url": "https://www.speedtest.net/run", "prize_usd": 0.0, "probability": 0.3, "effort": 3.0, "deadline": "", "value": 0.0}, "status": "", "detail": ""}
+{"ts": "2026-11-27T05:49:44+00:00", "event": "tool_call", "tool": "fetch.page", "args": {"url": "https://fast.com/"}, "status": "", "detail": ""}
+{"ts": "2026-11-27T05:49:45+00:00", "event": "tool_result", "tool": "fetch.page", "args": {}, "status": "ok", "detail": "2625 chars"}
+{"ts": "2026-11-27T05:49:45+00:00", "event": "tool_call", "tool": "score.opportunity", "args": {"url": "https://fast.com/", "prize_usd": 0.0, "probability": 0.3, "effort": 2.0, "deadline": "", "value": 0.0}, "status": "", "detail": ""}
+{"ts": "2026-11-27T05:49:45+00:00", "event": "tool_call", "tool": "fetch.page", "args": {"url": "https://speed.cloudflare.com/"}, "status": "", "detail": ""}
+{"ts": "2026-11-27T05:49:46+00:00", "event": "tool_result", "tool": "fetch.page", "args": {}, "status": "ok", "detail": "1562 chars"}
+{"ts": "2026-11-27T05:49:46+00:00", "event": "tool_call", "tool": "score.opportunity", "args": {"url": "https://speed.cloudflare.com/", "prize_usd": 0.0, "probability": 0.3, "effort": 3.0, "deadline": "", "value": 0.0}, "status": "", "detail": ""}
+{"ts": "2026-11-27T05:49:46+00:00", "event": "tool_call", "tool": "fetch.page", "args": {"url": "https://en.m.wikipedia.org/wiki/Test"}, "status": "", "detail": ""}
+{"ts": "2026-11-27T05:49:47+00:00", "event": "tool_result", "tool": "fetch.page", "args": {}, "status": "ok", "detail": "5009 chars"}
+{"ts": "2026-11-27T05:49:47+00:00", "event": "tool_call", "tool": "score.opportunity", "args": {"url": "https://en.m.wikipedia.org/wiki/Test", "prize_usd": 0.0, "probability": 0.3, "effort": 3.0, "deadline": "", "value": 0.0}, "status": "", "detail": ""}
+{"ts": "2026-11-27T05:49:47+00:00", "event": "tool_call", "tool": "fetch.page", "args": {"url": "https://www.merriam-webster.com/dictionary/test"}, "status": "", "detail": ""}
+{"ts": "2026-11-27T05:49:48+00:00", "event": "tool_result", "tool": "fetch.page", "args": {}, "status": "error", "detail": "HTTPError: HTTP Error 403: Forbidden"}
+{"ts": "2026-11-27T05:49:48+00:00", "event": "tool_call", "tool": "score.opportunity", "args": {"url": "https://www.merriam-webster.com/dictionary/test", "prize_usd": 0.0, "probability": 0.12, "effort": 3.0, "deadline": "", "value": 0.0}, "status": "", "detail": ""}
+{"ts": "2026-11-27T05:49:48+00:00", "event": "tool_call", "tool": "fetch.page", "args": {"url": "https://www.highspeedinternet.com/tools/speed-test?msockid=09ae9958bba4663012148146ba21671f"}, "status": "", "detail": ""}
+{"ts": "2026-11-27T05:49:50+00:00", "event": "tool_result", "tool": "fetch.page", "args": {}, "status": "ok", "detail": "20000 chars"}
+{"ts": "2026-11-27T05:49:50+00:00", "event": "tool_call", "tool": "score.opportunity", "args": {"url": "https://www.highspeedinternet.com/tools/speed-test?msockid=09ae9958bba4663012148146ba21671f", "prize_usd": 0.0, "probability": 0.3, "effort": 3.0, "deadline": "", "value": 0.0}, "status": "", "detail": ""}
+{"ts": "2026-11-27T05:49:50+00:00", "event": "tool_call", "tool": "fetch.page", "args": {"url": "https://www.att.com/support/speedtest/?msockid=09ae9958bba4663012148146ba21671f"}, "status": "", "detail": ""}
+{"ts": "2026-11-27T05:49:51+00:00", "event": "tool_result", "tool": "fetch.page", "args": {}, "status": "ok", "detail": "17528 chars"}
+{"ts": "2026-11-27T05:49:51+00:00", "event": "tool_call", "tool": "score.opportunity", "args": {"url": "https://www.att.com/support/speedtest/?msockid=09ae9958bba4663012148146ba21671f", "prize_usd": 0.0, "probability": 0.3, "effort": 3.0, "deadline": "", "value": 0.0}, "status": "", "detail": ""}
+{"ts": "2026-11-27T05:49:51+00:00", "event": "tool_call", "tool": "fetch.page", "args": {"url": "https://www.verizon.com/SpeedTest/?msockid=09ae9958bba4663012148146ba21671f"}, "status": "", "detail": ""}
+{"ts": "2026-11-27T05:49:52+00:00", "event": "tool_result", "tool": "fetch.page", "args": {}, "status": "ok", "detail": "8937 chars"}
+{"ts": "2026-11-27T05:49:52+00:00", "event": "tool_call", "tool": "score.opportunity", "args": {"url": "https://www.verizon.com/SpeedTest/?msockid=09ae9958bba4663012148146ba21671f", "prize_usd": 0.0, "probability": 0.3, "effort": 3.0, "deadline": "", "value": 0.0}, "status": "", "detail": ""}
+{"ts": "2026-11-27T05:49:52+00:00", "event": "tool_call", "tool": "fetch.page", "args": {"url": "https://www.spectrum.com/internet/speed-test?msockid=09ae9958bba4663012148146ba21671f"}, "status": "", "detail": ""}
+{"ts": "2026-11-27T05:49:53+00:00", "event": "tool_result", "tool": "fetch.page", "args": {}, "status": "ok", "detail": "3693 chars"}
+{"ts": "2026-11-27T05:49:53+00:00", "event": "tool_call", "tool": "score.opportunity", "args": {"url": "https://www.spectrum.com/internet/speed-test?msockid=09ae9958bba4663012148146ba21671f", "prize_usd": 0.0, "probability": 0.3, "effort": 3.0, "deadline": "", "value": 0.0}, "status": "", "detail": ""}
+{"ts": "2026-11-27T05:49:53+00:00", "event": "tool_call", "tool": "report.write", "args": {"path": "/home/hatch/workspace/agentware-entry/briefs/brief-20261127T054953Z.md"}, "status": "", "detail": ""}
+{"ts": "2026-11-27T05:49:53+00:00", "event": "run_end", "tool": "", "args": {}, "status": "ok", "detail": "verified=9 unverified=1 brief=brief-20261127T054953Z.md"}

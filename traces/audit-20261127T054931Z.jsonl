@@ -1,0 +1,35 @@
+{"ts": "2026-11-27T05:49:31+00:00", "event": "run_start", "tool": "", "args": {"topic": "AI agent bounties", "limit": 10}, "status": "", "detail": ""}
+{"ts": "2026-11-27T05:49:31+00:00", "event": "tool_call", "tool": "search.web", "args": {"topic": "AI agent bounties"}, "status": "", "detail": ""}
+{"ts": "2026-11-27T05:49:32+00:00", "event": "tool_result", "tool": "search.web", "args": {}, "status": "ok", "detail": "10 candidates"}
+{"ts": "2026-11-27T05:49:32+00:00", "event": "tool_call", "tool": "fetch.page", "args": {"url": "https://refer.flocksafety.com/community/jonesboro-safe"}, "status": "", "detail": ""}
+{"ts": "2026-11-27T05:49:33+00:00", "event": "tool_result", "tool": "fetch.page", "args": {}, "status": "ok", "detail": "13193 chars"}
+{"ts": "2026-11-27T05:49:33+00:00", "event": "tool_call", "tool": "score.opportunity", "args": {"url": "https://refer.flocksafety.com/community/jonesboro-safe", "prize_usd": 1160.0, "probability": 0.3, "effort": 3.0, "deadline": "", "value": 116.0}, "status": "", "detail": ""}
+{"ts": "2026-11-27T05:49:33+00:00", "event": "tool_call", "tool": "fetch.page", "args": {"url": "https://www.flocksafety.com/industries/parks-public-spaces"}, "status": "", "detail": ""}
+{"ts": "2026-11-27T05:49:33+00:00", "event": "tool_result", "tool": "fetch.page", "args": {}, "status": "ok", "detail": "7741 chars"}
+{"ts": "2026-11-27T05:49:33+00:00", "event": "tool_call", "tool": "score.opportunity", "args": {"url": "https://www.flocksafety.com/industries/parks-public-spaces", "prize_usd": 50000.0, "probability": 0.3, "effort": 2.0, "deadline": "2026-11-19", "value": 7500.0}, "status": "", "detail": ""}
+{"ts": "2026-11-27T05:49:33+00:00", "event": "tool_call", "tool": "fetch.page", "args": {"url": "https://www.flocksafety.com/faq"}, "status": "", "detail": ""}
+{"ts": "2026-11-27T05:49:34+00:00", "event": "tool_result", "tool": "fetch.page", "args": {}, "status": "ok", "detail": "20000 chars"}
+{"ts": "2026-11-27T05:49:34+00:00", "event": "tool_call", "tool": "score.opportunity", "args": {"url": "https://www.flocksafety.com/faq", "prize_usd": 50000.0, "probability": 0.3, "effort": 3.0, "deadline": "2026-11-19", "value": 5000.0}, "status": "", "detail": ""}
+{"ts": "2026-11-27T05:49:34+00:00", "event": "tool_call", "tool": "fetch.page", "args": {"url": "https://refer.flocksafety.com/community-partnership-camera"}, "status": "", "detail": ""}
+{"ts": "2026-11-27T05:49:34+00:00", "event": "tool_result", "tool": "fetch.page", "args": {}, "status": "ok", "detail": "2795 chars"}
+{"ts": "2026-11-27T05:49:34+00:00", "event": "tool_call", "tool": "score.opportunity", "args": {"url": "https://refer.flocksafety.com/community-partnership-camera", "prize_usd": 0.0, "probability": 0.3, "effort": 3.0, "deadline": "", "value": 0.0}, "status": "", "detail": ""}
+{"ts": "2026-11-27T05:49:34+00:00", "event": "tool_call", "tool": "fetch.page", "args": {"url": "https://users.flocksafety.com/"}, "status": "", "detail": ""}
+{"ts": "2026-11-27T05:49:35+00:00", "event": "tool_result", "tool": "fetch.page", "args": {}, "status": "ok", "detail": "56 chars"}
+{"ts": "2026-11-27T05:49:35+00:00", "event": "tool_call", "tool": "score.opportunity", "args": {"url": "https://users.flocksafety.com/", "prize_usd": 0.0, "probability": 0.3, "effort": 3.0, "deadline": "", "value": 0.0}, "status": "", "detail": ""}
+{"ts": "2026-11-27T05:49:35+00:00", "event": "tool_call", "tool": "fetch.page", "args": {"url": "https://resources.flocksafety.com/community/"}, "status": "", "detail": ""}
+{"ts": "2026-11-27T05:49:36+00:00", "event": "tool_result", "tool": "fetch.page", "args": {}, "status": "ok", "detail": "6021 chars"}
+{"ts": "2026-11-27T05:49:36+00:00", "event": "tool_call", "tool": "score.opportunity", "args": {"url": "https://resources.flocksafety.com/community/", "prize_usd": 0.0, "probability": 0.3, "effort": 3.0, "deadline": "", "value": 0.0}, "status": "", "detail": ""}
+{"ts": "2026-11-27T05:49:36+00:00", "event": "tool_call", "tool": "fetch.page", "args": {"url": "https://resources.flocksafety.com/meetflock/"}, "status": "", "detail": ""}
+{"ts": "2026-11-27T05:49:37+00:00", "event": "tool_result", "tool": "fetch.page", "args": {}, "status": "ok", "detail": "3318 chars"}
+{"ts": "2026-11-27T05:49:37+00:00", "event": "tool_call", "tool": "score.opportunity", "args": {"url": "https://resources.flocksafety.com/meetflock/", "prize_usd": 0.0, "probability": 0.3, "effort": 3.0, "deadline": "", "value": 0.0}, "status": "", "detail": ""}
+{"ts": "2026-11-27T05:49:37+00:00", "event": "tool_call", "tool": "fetch.page", "args": {"url": "https://search-2.flocksafety.com/?startDate=1753050649851&endDate=1753057849852&makes=Dodge&colors=red&builds=Sedan&licensePlateTypes=all&searchReason=SHOOTING&corpus=onlyPlates&view=map&device=49f639e6-a38d-4a73-bcbb-2d9f59c362e2"}, "status": "", "detail": ""}
+{"ts": "2026-11-27T05:49:37+00:00", "event": "tool_result", "tool": "fetch.page", "args": {}, "status": "error", "detail": "empty page text (JS-only or non-HTML)"}
+{"ts": "2026-11-27T05:49:37+00:00", "event": "tool_call", "tool": "score.opportunity", "args": {"url": "https://search-2.flocksafety.com/?startDate=1753050649851&endDate=1753057849852&makes=Dodge&colors=red&builds=Sedan&licensePlateTypes=all&searchReason=SHOOTING&corpus=onlyPlates&view=map&device=49f639e6-a38d-4a73-bcbb-2d9f59c362e2", "prize_usd": 0.0, "probability": 0.12, "effort": 3.0, "deadline": "", "value": 0.0}, "status": "", "detail": ""}
+{"ts": "2026-11-27T05:49:37+00:00", "event": "tool_call", "tool": "fetch.page", "args": {"url": "https://events.flocksafety.com/"}, "status": "", "detail": ""}
+{"ts": "2026-11-27T05:49:38+00:00", "event": "tool_result", "tool": "fetch.page", "args": {}, "status": "ok", "detail": "195 chars"}
+{"ts": "2026-11-27T05:49:38+00:00", "event": "tool_call", "tool": "score.opportunity", "args": {"url": "https://events.flocksafety.com/", "prize_usd": 0.0, "probability": 0.3, "effort": 3.0, "deadline": "", "value": 0.0}, "status": "", "detail": ""}
+{"ts": "2026-11-27T05:49:38+00:00", "event": "tool_call", "tool": "fetch.page", "args": {"url": "https://www.flocksafety.com/customers/how-tulsa-pd-empowered-their-force-with-real-time-intelligence-via-flockos"}, "status": "", "detail": ""}
+{"ts": "2026-11-27T05:49:38+00:00", "event": "tool_result", "tool": "fetch.page", "args": {}, "status": "ok", "detail": "10032 chars"}
+{"ts": "2026-11-27T05:49:38+00:00", "event": "tool_call", "tool": "score.opportunity", "args": {"url": "https://www.flocksafety.com/customers/how-tulsa-pd-empowered-their-force-with-real-time-intelligence-via-flockos", "prize_usd": 50000.0, "probability": 0.3, "effort": 3.0, "deadline": "2026-11-19", "value": 5000.0}, "status": "", "detail": ""}
+{"ts": "2026-11-27T05:49:38+00:00", "event": "tool_call", "tool": "report.write", "args": {"path": "/home/hatch/workspace/agentware-entry/briefs/brief-20261127T054938Z.md"}, "status": "", "detail": ""}
+{"ts": "2026-11-27T05:49:38+00:00", "event": "run_end", "tool": "", "args": {}, "status": "ok", "detail": "verified=9 unverified=1 brief=brief-20261127T054938Z.md"}

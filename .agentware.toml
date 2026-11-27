@@ -1,0 +1,6 @@
+name = "gap-scout"
+track = "Research & Study"
+tagline = "An autonomous research agent that hunts money-making opportunities, verifies them at the source, and ranks them by (prize x probability) / effort into a sourced, deadline-aware briefing."
+runtime = "python3"
+entrypoint = "src/main.py"
+license = "MIT"

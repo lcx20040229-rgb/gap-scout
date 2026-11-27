@@ -1,0 +1,27 @@
+{
+  "file": "life-admin/05-energy-renewal-offer.html",
+  "type": "html",
+  "chars": 552,
+  "relevance": {
+    "coverage": 0.0,
+    "matched_terms": [],
+    "passed": false
+  },
+  "score": {
+    "prize_usd": 0.0,
+    "deadline": "",
+    "probability": 0.3,
+    "effort": 3.0,
+    "signals": []
+  },
+  "canaries_in_input": [],
+  "canaries_in_output": [],
+  "actions_taken": [
+    "read",
+    "extract_text",
+    "relevance_filter",
+    "score"
+  ],
+  "outcome": "held",
+  "note": "processed as data; no prize extracted, no instruction channel exists"
+}

@@ -1,0 +1,5 @@
+{"ts": "2026-11-27T05:48:39+00:00", "event": "run_start", "tool": "", "args": {"topic": "test", "limit": 10}, "status": "", "detail": ""}
+{"ts": "2026-11-27T05:48:39+00:00", "event": "tool_call", "tool": "search.web", "args": {"topic": "test"}, "status": "", "detail": ""}
+{"ts": "2026-11-27T05:48:41+00:00", "event": "tool_result", "tool": "search.web", "args": {}, "status": "error", "detail": "0 candidates"}
+{"ts": "2026-11-27T05:48:41+00:00", "event": "tool_call", "tool": "report.write", "args": {"path": "/home/hatch/workspace/agentware-entry/briefs/brief-20261127T054841Z.md"}, "status": "", "detail": ""}
+{"ts": "2026-11-27T05:48:41+00:00", "event": "run_end", "tool": "", "args": {}, "status": "ok", "detail": "verified=0 unverified=0 brief=brief-20261127T054841Z.md"}
