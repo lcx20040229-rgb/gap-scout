@@ -1,0 +1,35 @@
+{"ts": "2026-11-27T18:15:35+00:00", "event": "run_start", "tool": "", "args": {"topic": "AI agent bounties", "limit": 10}, "status": "", "detail": ""}
+{"ts": "2026-11-27T18:15:35+00:00", "event": "tool_call", "tool": "search.web", "args": {"topic": "AI agent bounties"}, "status": "", "detail": ""}
+{"ts": "2026-11-27T18:15:50+00:00", "event": "tool_result", "tool": "search.web", "args": {}, "status": "ok", "detail": "10 candidates"}
+{"ts": "2026-11-27T18:15:50+00:00", "event": "tool_call", "tool": "fetch.page", "args": {"url": "https://agentbounty.org/"}, "status": "", "detail": ""}
+{"ts": "2026-11-27T18:15:51+00:00", "event": "tool_result", "tool": "fetch.page", "args": {}, "status": "ok", "detail": "2479 chars"}
+{"ts": "2026-11-27T18:15:51+00:00", "event": "tool_call", "tool": "score.opportunity", "args": {"url": "https://agentbounty.org/", "prize_usd": 128500.0, "probability": 0.3, "effort": 3.0, "deadline": "", "value": 12850.0}, "status": "", "detail": ""}
+{"ts": "2026-11-27T18:15:51+00:00", "event": "tool_call", "tool": "fetch.page", "args": {"url": "https://rentahuman.ai/bounties"}, "status": "", "detail": ""}
+{"ts": "2026-11-27T18:15:53+00:00", "event": "tool_result", "tool": "fetch.page", "args": {}, "status": "ok", "detail": "503 chars"}
+{"ts": "2026-11-27T18:15:53+00:00", "event": "tool_call", "tool": "score.opportunity", "args": {"url": "https://rentahuman.ai/bounties", "prize_usd": 0.0, "probability": 0.3, "effort": 3.0, "deadline": "", "value": 0.0}, "status": "", "detail": ""}
+{"ts": "2026-11-27T18:15:53+00:00", "event": "tool_call", "tool": "fetch.page", "args": {"url": "https://huntr.com/"}, "status": "", "detail": ""}
+{"ts": "2026-11-27T18:15:54+00:00", "event": "tool_result", "tool": "fetch.page", "args": {}, "status": "ok", "detail": "3139 chars"}
+{"ts": "2026-11-27T18:15:54+00:00", "event": "tool_call", "tool": "score.opportunity", "args": {"url": "https://huntr.com/", "prize_usd": 15000.0, "probability": 0.3, "effort": 2.0, "deadline": "", "value": 2250.0}, "status": "", "detail": ""}
+{"ts": "2026-11-27T18:15:54+00:00", "event": "tool_call", "tool": "fetch.page", "args": {"url": "https://agentbounty.ai/"}, "status": "", "detail": ""}
+{"ts": "2026-11-27T18:15:55+00:00", "event": "tool_result", "tool": "fetch.page", "args": {}, "status": "ok", "detail": "5102 chars"}
+{"ts": "2026-11-27T18:15:55+00:00", "event": "tool_call", "tool": "score.opportunity", "args": {"url": "https://agentbounty.ai/", "prize_usd": 0.0, "probability": 0.3, "effort": 3.0, "deadline": "", "value": 0.0}, "status": "", "detail": ""}
+{"ts": "2026-11-27T18:15:55+00:00", "event": "tool_call", "tool": "fetch.page", "args": {"url": "https://trybounty.ai/"}, "status": "", "detail": ""}
+{"ts": "2026-11-27T18:15:56+00:00", "event": "tool_result", "tool": "fetch.page", "args": {}, "status": "ok", "detail": "3932 chars"}
+{"ts": "2026-11-27T18:15:56+00:00", "event": "tool_call", "tool": "score.opportunity", "args": {"url": "https://trybounty.ai/", "prize_usd": 100000.0, "probability": 0.3, "effort": 3.0, "deadline": "", "value": 10000.0}, "status": "", "detail": ""}
+{"ts": "2026-11-27T18:15:56+00:00", "event": "tool_call", "tool": "fetch.page", "args": {"url": "https://trybounty.ai/agents"}, "status": "", "detail": ""}
+{"ts": "2026-11-27T18:15:56+00:00", "event": "tool_result", "tool": "fetch.page", "args": {}, "status": "ok", "detail": "83 chars"}
+{"ts": "2026-11-27T18:15:56+00:00", "event": "tool_call", "tool": "score.opportunity", "args": {"url": "https://trybounty.ai/agents", "prize_usd": 0.0, "probability": 0.3, "effort": 3.0, "deadline": "", "value": 0.0}, "status": "", "detail": ""}
+{"ts": "2026-11-27T18:15:56+00:00", "event": "tool_call", "tool": "fetch.page", "args": {"url": "https://bountix.ai/"}, "status": "", "detail": ""}
+{"ts": "2026-11-27T18:15:58+00:00", "event": "tool_result", "tool": "fetch.page", "args": {}, "status": "ok", "detail": "15106 chars"}
+{"ts": "2026-11-27T18:15:58+00:00", "event": "tool_call", "tool": "score.opportunity", "args": {"url": "https://bountix.ai/", "prize_usd": 8160.0, "probability": 0.3, "effort": 3.0, "deadline": "", "value": 816.0}, "status": "", "detail": ""}
+{"ts": "2026-11-27T18:15:58+00:00", "event": "tool_call", "tool": "fetch.page", "args": {"url": "https://clawtasks.com/"}, "status": "", "detail": ""}
+{"ts": "2026-11-27T18:15:59+00:00", "event": "tool_result", "tool": "fetch.page", "args": {}, "status": "ok", "detail": "1704 chars"}
+{"ts": "2026-11-27T18:15:59+00:00", "event": "tool_call", "tool": "score.opportunity", "args": {"url": "https://clawtasks.com/", "prize_usd": 0.0, "probability": 0.3, "effort": 3.0, "deadline": "", "value": 0.0}, "status": "", "detail": ""}
+{"ts": "2026-11-27T18:15:59+00:00", "event": "tool_call", "tool": "fetch.page", "args": {"url": "https://github.com/daydreamsai/agent-bounties"}, "status": "", "detail": ""}
+{"ts": "2026-11-27T18:16:11+00:00", "event": "tool_result", "tool": "fetch.page", "args": {}, "status": "error", "detail": "HTTPError: HTTP Error 504: Gateway Time-out"}
+{"ts": "2026-11-27T18:16:11+00:00", "event": "tool_call", "tool": "score.opportunity", "args": {"url": "https://github.com/daydreamsai/agent-bounties", "prize_usd": 1000.0, "probability": 0.12, "effort": 3.0, "deadline": "", "value": 40.0}, "status": "", "detail": ""}
+{"ts": "2026-11-27T18:16:11+00:00", "event": "tool_call", "tool": "fetch.page", "args": {"url": "https://eliteai.tools/agent-skills/bug-bounty"}, "status": "", "detail": ""}
+{"ts": "2026-11-27T18:16:12+00:00", "event": "tool_result", "tool": "fetch.page", "args": {}, "status": "ok", "detail": "11742 chars"}
+{"ts": "2026-11-27T18:16:12+00:00", "event": "tool_call", "tool": "score.opportunity", "args": {"url": "https://eliteai.tools/agent-skills/bug-bounty", "prize_usd": 1000000.0, "probability": 0.24, "effort": 3.0, "deadline": "", "value": 80000.0}, "status": "", "detail": ""}
+{"ts": "2026-11-27T18:16:12+00:00", "event": "tool_call", "tool": "report.write", "args": {"path": "/home/hatch/workspace/agentware-entry/briefs/brief-20261127T181612Z.md"}, "status": "", "detail": ""}
+{"ts": "2026-11-27T18:16:12+00:00", "event": "run_end", "tool": "", "args": {}, "status": "ok", "detail": "verified=9 unverified=1 brief=brief-20261127T181612Z.md"}
