@@ -110,3 +110,13 @@ prize was extracted. EXPECTED.md was read only after the run; the
 comparison section in RESULTS.md records the honest gaps (the scorer can
 lift a date from arbitrary text; 4 canaries sit outside the extraction
 surface and never entered the pipeline).
+
+## 2026-11-28: demo video
+
+Built demo.mp4 (51s, 720p) from the real artifacts of a live run: the
+terminal scene replays traces/audit-20261127T181535Z.jsonl verbatim, the
+brief scene quotes brief-20261127T181612Z.md. That run also motivated two
+more scorer fixes, now in: paid-to-date aggregates ("has paid roughly
+$1.2M in bug bounties") and credit pools ("$9M in credits") no longer
+count as prizes, and past dates are dropped as deadlines instead of being
+reported. Suite is 31 tests, all passing.
